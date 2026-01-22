@@ -1,0 +1,78 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* About Section */
+.about {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 50px 40px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* Heading */
+.about h2 {
+    font-size: 2.8rem;
+    color: #4a6cf7;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+/* Underline effect */
+.about h2::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background-color: #4a6cf7;
+    display: block;
+    margin: 12px auto 0;
+    border-radius: 2px;
+}
+
+/* Paragraph text */
+.about p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Highlight name */
+.about p strong {
+    color: #4a6cf7;
+}
+
+/* Hover effect */
+.about:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .about {
+        margin: 40px 20px;
+        padding: 35px 25px;
+    }
+
+    .about h2 {
+        font-size: 2.2rem;
+    }
+
+    .about p {
+        font-size: 1rem;
+    }
+}
